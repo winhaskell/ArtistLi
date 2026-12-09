@@ -45,13 +45,27 @@ function closeLightbox() {
   document.getElementById('lightbox').classList.remove('show');
 }
 
-// 4. 点击“咨询收藏此作”自动跳转到联系表单并填入画作名称
+ 
+
+
+// 4. 点击“咨询收藏此作”自动跳转到联系表单并选中对应画作
 function inquireArt(artName) {
-  const noteInput = document.getElementById('inquiryNote');
-  noteInput.value = `您好，我对李老师的在售原作 ${artName} 很感兴趣，想进一步了解收藏详情。`;
+  const selectEl = document.getElementById('artSelect');
+  for (let i = 0; i < selectEl.options.length; i++) {
+    if (selectEl.options[i].value.includes(artName)) {
+      selectEl.selectedIndex = i;
+      break;
+    }
+  }
   document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
-  noteInput.focus();
+  document.getElementById('visitorName').focus();
 }
+
+
+
+
+
+
 
 // 5. 一键复制微信号
 function copyWechat() {
@@ -61,17 +75,46 @@ function copyWechat() {
   });
 }
 
-// 6. 提交收藏咨询单（生成可复制文本）
-function submitInquiry(e) {
-  e.preventDefault();
-  const name = document.getElementById('visitorName').value;
-  const contact = document.getElementById('visitorContact').value;
-  const note = document.getElementById('inquiryNote').value;
-  const summary = `【李老师艺术空间 · 收藏咨询】\n称呼：${name}\n联系方式：${contact}\n需求：${note}`;
 
-  navigator.clipboard.writeText(summary).then(() => {
-    alert('咨询信息已自动复制到剪贴板！您可以直接粘贴发送给李老师微信。');
-  }).catch(() => {
-    alert('感谢您的留言！请添加页面上的微信联系李老师工作室。');
-  });
+// 6. 生成带专属编号的预约凭证（兼容所有浏览器及本地直接打开）
+let latestTicketText = '';
+
+function generateArtTicket(e) {
+  e.preventDefault();
+  const name = document.getElementById('visitorName').value.trim();
+  const phone = document.getElementById('visitorPhone').value.trim();
+  const art = document.getElementById('artSelect').value;
+
+  // 生成随机4位预约编号
+  const randomCode = Math.floor(1000 + Math.random() * 9000);
+  const ticketId = `LZH-${randomCode}`;
+
+  document.getElementById('ticketNo').innerText = `编号：${ticketId}`;
+  document.getElementById('ticketContent').innerHTML = `
+    <div><strong>预约人：</strong>${name}</div>
+    <div><strong>联系电话：</strong>${phone}</div>
+    <div><strong>意向作品：</strong>${art}</div>
+  `;
+
+  latestTicketText = `【李正衡艺术空间 · 收藏预约】\n预约编号：${ticketId}\n姓名：${name}\n电话：${phone}\n意向作品：${art}`;
+  document.getElementById('artTicketBox').style.display = 'block';
 }
+
+// 兼容所有环境的复制功能
+function copyTicketText() {
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(latestTicketText).then(() => {
+      alert('预约信息已复制！请打开微信粘贴发送给工作室。');
+    });
+  } else {
+    const textarea = document.createElement('textarea');
+    textarea.value = latestTicketText;
+    document.body.appendChild(textarea);
+    textarea.select();
+    document.execCommand('copy');
+    document.body.removeChild(textarea);
+    alert('预约信息已复制！请打开微信粘贴发送给工作室。');
+  }
+}
+
+
