@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>李老师艺术工作室 | 个人艺术官网</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- 顶部导航栏 -->
+  <header>
+    <div class="container nav-wrapper">
+      <a href="#home" class="logo">李老师<span>艺术空间</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">个人简介</a>
+        <a href="#achievements">个人成就</a>
+        <a href="#gallery">艺术作品</a>
+        <a href="#shop">画作售卖</a>
+        <a href="#contact" class="nav-cta">联系方式</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+    </div>
+  </header>
+
+  <!-- 首屏 Banner -->
+  <section id="home" class="hero">
+    <div class="container">
+      <span class="hero-tag">ARTIST PORTFOLIO & GALLERY</span>
+      <h1>笔墨写心，观照自然之境</h1>
+      <p>专注于当代艺术探索与传统审美融合，每一幅作品皆为时间与心境的沉淀。</p>
+      <div class="hero-btns">
+        <a href="#gallery" class="btn">赏析艺术作品</a>
+        <a href="#shop" class="btn btn-outline">收藏在售画作</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1. 个人简介 -->
+  <section id="about" class="section bg-alt">
+    <div class="container about-grid">
+      <div class="about-img">
+        <!-- 拿到照片后替换为 images/artist.jpg -->
+        <img src="https://unsplash.com" alt="李老师肖像" />
+      </div>
+      <div class="about-content">
+        <span class="section-subtitle">BIOGRAPHY · 个人简介</span>
+        <h2 class="section-title">关于李老师</h2>
+        <p>李老师，职业艺术家。自幼研习书画艺术，深耕艺术创作数十载，形成了兼具东方意境与现代构成美学的独特个人风格。</p>
+        <p>作品常以自然山水、人文精神与内心观照为主题，画面注重气韵生动与留白张力，多次受邀参加国内外重要艺术展览，并被多家艺术机构及海内外藏家珍藏。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. 个人成就 -->
+  <section id="achievements" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">ACHIEVEMENTS · 个人成就</span>
+        <h2 class="section-title">展览与艺术履历</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="year">2025</span>
+          <div class="detail">
+            <h3>“境由心生”个人艺术作品展</h3>
+            <p>于当代美术馆成功举办个人专场画展，展出精品力作四十余幅。</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <span class="year">2023</span>
+          <div class="detail">
+            <h3>全国当代书画艺术邀请展 · 优秀作品奖</h3>
+            <p>参展作品获学术委员会高度评价，并被主办方永久馆藏。</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <span class="year">2020</span>
+          <div class="detail">
+            <h3>作品入选《当代中国艺术年鉴》</h3>
+            <p>多幅代表作收录于年度艺术文献，引发艺术界与收藏界广泛关注。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. 艺术作品（馆藏赏析） -->
+  <section id="gallery" class="section bg-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">ARTWORKS · 艺术作品</span>
+        <h2 class="section-title">精选作品赏析</h2>
+      </div>
+
+      <!-- 分类筛选按钮 -->
+      <div class="filter-tabs">
+        <button class="tab-btn active" data-filter="all">全部作品</button>
+        <button class="tab-btn" data-filter="landscape">山水意境</button>
+        <button class="tab-btn" data-filter="abstract">当代水墨</button>
+      </div>
+
+      <div class="art-grid">
+        <div class="art-card" data-category="landscape" onclick="openLightbox(this)">
+          <div class="art-frame">
+            <img src="https://unsplash.com" alt="云山清音" />
+          </div>
+          <div class="art-meta">
+            <h3>《云山清音》</h3>
+            <p>纸本设色 · 68 × 136 cm · 2025</p>
+          </div>
+        </div>
+
+        <div class="art-card" data-category="abstract" onclick="openLightbox(this)">
+          <div class="art-frame">
+            <img src="https://unsplash.com" alt="墨韵流光" />
+          </div>
+          <div class="art-meta">
+            <h3>《墨韵流光》</h3>
+            <p>综合材料 · 90 × 90 cm · 2024</p>
+          </div>
+        </div>
+
+        <div class="art-card" data-category="landscape" onclick="openLightbox(this)">
+          <div class="art-frame">
+            <img src="https://unsplash.com" alt="秋山行旅" />
+          </div>
+          <div class="art-meta">
+            <h3>《秋山行旅》</h3>
+            <p>纸本水墨 · 50 × 100 cm · 2024</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. 画作售卖（艺术收藏） -->
+  <section id="shop" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">COLLECTION · 画作售卖</span>
+        <h2 class="section-title">原作收藏与定制</h2>
+        <p class="section-desc">所有在售画作均为李老师亲笔原作，附带亲笔签名收藏证书。</p>
+      </div>
+
+      <div class="art-grid">
+        <div class="art-card shop-card">
+          <div class="art-frame">
+            <span class="status-badge available">在售原作</span>
+            <img src="https://unsplash.com" alt="春风拂槛" />
+          </div>
+          <div class="art-meta">
+            <div class="shop-top">
+              <h3>《春风拂槛》</h3>
+              <span class="price">¥ 6,800</span>
+            </div>
+            <p>尺寸：68 × 68 cm | 材质：宣纸镜心（含装裱）</p>
+            <button class="btn-inquire" onclick="inquireArt('《春风拂槛》')">咨询收藏此作</button>
+          </div>
+        </div>
+
+        <div class="art-card shop-card">
+          <div class="art-frame">
+            <span class="status-badge available">在售原作</span>
+            <img src="https://unsplash.com" alt="静水流深" />
+          </div>
+          <div class="art-meta">
+            <div class="shop-top">
+              <h3>《静水流深》</h3>
+              <span class="price">¥ 12,000</span>
+            </div>
+            <p>尺寸：138 × 69 cm | 材质：纸本水墨（附收藏证书）</p>
+            <button class="btn-inquire" onclick="inquireArt('《静水流深》')">咨询收藏此作</button>
+          </div>
+        </div>
+
+        <div class="art-card shop-card">
+          <div class="art-frame">
+            <span class="status-badge sold">已藏 · SOLD</span>
+            <img src="https://unsplash.com" alt="松风明月" />
+          </div>
+          <div class="art-meta">
+            <div class="shop-top">
+              <h3>《松风明月》</h3>
+              <span class="price sold-text">私人藏家珍藏</span>
+            </div>
+            <p>尺寸：90 × 180 cm | 材质：纸本设色</p>
+            <button class="btn-inquire disabled" disabled>作品已售出</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. 联系方式 -->
+  <section id="contact" class="section bg-alt">
+    <div class="container contact-box">
+      <div class="contact-info">
+        <span class="section-subtitle">CONTACT · 联系方式</span>
+        <h2 class="section-title">作品收藏与艺术交流</h2>
+        <p>如需收藏在售原作、预约画室参观或探讨艺术展览合作，欢迎通过以下方式联系李老师工作室。</p>
+        <div class="contact-details">
+          <div><strong>工作室地址：</strong>中国 · 南京（具体地址可按需补充）</div>
+          <div><strong>联系电话 / 微信：</strong><span id="wechatNum">138-0000-0000</span> <button class="copy-btn" onclick="copyWechat()">复制微信号</button></div>
+          <div><strong>电子邮箱：</strong>artist@example.com</div>
+        </div>
+      </div>
+      <div class="contact-form-wrap">
+        <form id="inquiryForm" onsubmit="submitInquiry(event)">
+          <input type="text" id="visitorName" placeholder="您的称呼 *" required />
+          <input type="text" id="visitorContact" placeholder="您的电话或微信号 *" required />
+          <textarea id="inquiryNote" rows="4" placeholder="请填写您感兴趣的作品名称或交流需求..."></textarea>
+          <button type="submit" class="btn" style="width: 100%;">生成收藏咨询单</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 底部版权与设计署名 -->
+  <footer>
+    <div class="container">
+      <div>© 2026 李老师 版权所有</div>
+      <div style="margin-top: 4px;">
+        开发与设计: <a href="https://chenmujun.cn" target="_blank" rel="noopener noreferrer">Alan Chen</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 高清大图灯箱弹窗 -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <span class="close-btn">&times;</span>
+    <img id="lightboxImg" src="" alt="作品大图" />
+    <div id="lightboxCaption"></div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
