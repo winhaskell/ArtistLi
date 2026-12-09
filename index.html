@@ -206,17 +206,55 @@
           <div><strong>电子邮箱：</strong>studio@example.com</div>
         </div>
       </div>
-      <div class="contact-form-wrap">
-        <form id="inquiryForm" onsubmit="submitInquiry(event)">
-          <input type="text" id="visitorName" placeholder="您的称呼 *" required />
-          <input type="text" id="visitorContact" placeholder="您的电话或微信号 *" required />
-          <textarea id="inquiryNote" rows="4" placeholder="请填写您感兴趣的作品名称或交流需求..."></textarea>
-          <button type="submit" class="btn" style="width: 100%;">生成收藏咨询单</button>
-        </form>
-      </div>
+
+
+
+
+      
+    <div class="contact-form-wrap">
+  <form id="inquiryForm" onsubmit="generateArtTicket(event)">
+    <input type="text" id="visitorName" placeholder="您的姓名 *" required />
+    <input type="tel" id="visitorPhone" placeholder="您的联系电话 *" required />
+    <select id="artSelect" required style="width: 100%; padding: 12px 14px; margin-bottom: 16px; border: 1px solid var(--border); background: #fff; font-family: inherit; font-size: 14px; color: var(--text-main); outline: none;">
+      <option value="">请选择感兴趣的作品或预约类型 *</option>
+      <option value="《墨韵流光·其一》（抽象水墨）">《墨韵流光·其一》（抽象水墨）</option>
+      <option value="《心印·清莲》（禅意水墨）">《心印·清莲》（禅意水墨）</option>
+      <option value="预约南京画室现场雅鉴">预约南京画室现场雅鉴</option>
+      <option value="艺术展览 / 私人定制咨询">艺术展览 / 私人定制咨询</option>
+    </select>
+    <button type="submit" class="btn" style="width: 100%;">生成专属预约号</button>
+  </form>
+
+  <!-- 生成后的可视化预约凭证卡片（默认隐藏） -->
+  <div id="artTicketBox" style="display: none; margin-top: 20px; padding: 22px; background: var(--bg-main); border: 1px solid var(--accent); border-radius: 4px;">
+    <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px dashed var(--border); padding-bottom: 10px; margin-bottom: 12px;">
+      <span style="font-weight: 600; color: var(--accent);">✓ 专属雅鉴预约凭证已生成</span>
+      <span id="ticketNo" style="font-family: sans-serif; font-size: 13px; font-weight: 600; color: var(--text-main);"></span>
+    </div>
+    <div id="ticketContent" style="font-size: 14px; color: var(--text-main); line-height: 1.8; margin-bottom: 16px;"></div>
+    <div style="display: flex; gap: 10px;">
+      <button type="button" onclick="copyTicketText()" class="btn" style="flex: 1; padding: 10px; font-size: 13px;">复制预约信息（发微信）</button>
+      <a href="tel:13800000000" class="btn btn-outline" style="flex: 1; padding: 10px; font-size: 13px; text-align: center;">一键拨打工作室</a>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+      
     </div>
   </section>
 
+
+
+
+
+
+  
   <!-- 底部版权与设计署名（上下左右正居中） -->
   <footer>
     <div class="container">
