@@ -178,7 +178,7 @@
 
   
   <!-- 4. 画作售卖（艺术收藏） -->
-  <section id="shop" class="section">
+    <section id="shop" class="section">
     <div class="container">
       <div class="section-header">
         <span class="section-subtitle">COLLECTION · 画作售卖</span>
@@ -186,7 +186,9 @@
         <p class="section-desc">所有在售作品均为艺术家李正衡亲笔水墨原作，附带亲笔签名收藏证书。</p>
       </div>
 
+      <!-- 所有售卖画作统一放在这一个 art-grid 里，自动每行 3 个 -->
       <div class="art-grid">
+        <!-- 第 1 行 -->
         <div class="art-card shop-card">
           <div class="art-frame">
             <span class="status-badge available">在售原作</span>
@@ -205,7 +207,7 @@
         <div class="art-card shop-card">
           <div class="art-frame">
             <span class="status-badge available">在售原作</span>
-            <img src="https://unsplash.com" alt="在售禅意水墨" />
+            <img src="images/pho002.jpg" alt="在售禅意水墨" />
           </div>
           <div class="art-meta">
             <div class="shop-top">
@@ -220,7 +222,7 @@
         <div class="art-card shop-card">
           <div class="art-frame">
             <span class="status-badge sold">已藏 · SOLD</span>
-            <img src="https://unsplash.com" alt="已藏作品" />
+            <img src="images/pho003.jpg" alt="已藏作品" />
           </div>
           <div class="art-meta">
             <div class="shop-top">
@@ -232,62 +234,51 @@
           </div>
         </div>
 
-
-
-
-  <div class="art-grid">
+        <!-- 第 2 行（直接接在后面，自动换行排成第 2 排 3 个） -->
         <div class="art-card shop-card">
           <div class="art-frame">
             <span class="status-badge available">在售原作</span>
-            <img src="images/pho001.jpg" alt="在售抽象水墨" />
+            <img src="images/pho004.jpg" alt="在售抽象水墨二" />
           </div>
           <div class="art-meta">
             <div class="shop-top">
-              <h3>《墨韵流光·其一》</h3>
+              <h3>《墨韵流光·其二》</h3>
               <span class="price">藏家询价</span>
             </div>
             <p>尺寸：68 × 68 cm | 材质：生宣水墨镜心（含装裱）</p>
-            <button class="btn-inquire" onclick="inquireArt('《墨韵流光·其一》')">咨询收藏此作</button>
+            <button class="btn-inquire" onclick="inquireArt('《墨韵流光·其二》')">咨询收藏此作</button>
           </div>
         </div>
 
-   
-
- 
-       <div class="art-card shop-card">
+        <div class="art-card shop-card">
           <div class="art-frame">
             <span class="status-badge available">在售原作</span>
-            <img src="https://unsplash.com" alt="在售禅意水墨" />
+            <img src="images/pho005.jpg" alt="在售禅意水墨二" />
           </div>
           <div class="art-meta">
             <div class="shop-top">
-              <h3>《心印·清莲》</h3>
+              <h3>《心印·清莲（二）》</h3>
               <span class="price">藏家询价</span>
             </div>
             <p>尺寸：136 × 68 cm | 材质：纸本水墨（附收藏证书）</p>
-            <button class="btn-inquire" onclick="inquireArt('《心印·清莲》')">咨询收藏此作</button>
+            <button class="btn-inquire" onclick="inquireArt('《心印·清莲（二）》')">咨询收藏此作</button>
           </div>
         </div>
 
         <div class="art-card shop-card">
           <div class="art-frame">
             <span class="status-badge sold">已藏 · SOLD</span>
-            <img src="https://unsplash.com" alt="已藏作品" />
+            <img src="images/pho006.jpg" alt="已藏作品二" />
           </div>
           <div class="art-meta">
             <div class="shop-top">
-              <h3>《太虚·墨象》</h3>
+              <h3>《太虚·墨象（二）》</h3>
               <span class="price sold-text">私人藏家珍藏</span>
             </div>
             <p>尺寸：90 × 180 cm | 材质：纸本抽象水墨</p>
             <button class="btn-inquire disabled" disabled>作品已售出</button>
           </div>
         </div>
-
-    
-
-
-        
       </div>
     </div>
   </section>
