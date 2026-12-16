@@ -477,13 +477,14 @@
         <p class="section-desc">所有在售作品均为艺术家李正衡亲笔水墨原作，附带亲笔签名收藏证书。</p>
       </div>
 
-      <!-- 所有售卖画作统一放在这一个 art-grid 里，自动每行 3 个 -->
+      
+      <!-- 所有售卖画作统一放在这一个 art-grid 里，自动每行 3 个（共 12 幅 · 4 行） -->
       <div class="art-grid">
         <!-- 第 1 行 -->
         <div class="art-card shop-card">
           <div class="art-frame">
             <span class="status-badge available">在售原作</span>
-            <img src="images/pho001.jpg" alt="在售抽象水墨" />
+            <img src="images/pho001.jpg" alt="在售抽象水墨" loading="lazy" />
           </div>
           <div class="art-meta">
             <div class="shop-top">
@@ -498,7 +499,7 @@
         <div class="art-card shop-card">
           <div class="art-frame">
             <span class="status-badge available">在售原作</span>
-            <img src="images/pho002.jpg" alt="在售禅意水墨" />
+            <img src="images/pho002.jpg" alt="在售禅意水墨" loading="lazy" />
           </div>
           <div class="art-meta">
             <div class="shop-top">
@@ -513,7 +514,7 @@
         <div class="art-card shop-card">
           <div class="art-frame">
             <span class="status-badge sold">已藏 · SOLD</span>
-            <img src="images/pho003.jpg" alt="已藏作品" />
+            <img src="images/pho003.jpg" alt="已藏作品" loading="lazy" />
           </div>
           <div class="art-meta">
             <div class="shop-top">
@@ -525,11 +526,11 @@
           </div>
         </div>
 
-        <!-- 第 2 行（直接接在后面，自动换行排成第 2 排 3 个） -->
+        <!-- 第 2 行 -->
         <div class="art-card shop-card">
           <div class="art-frame">
             <span class="status-badge available">在售原作</span>
-            <img src="images/pho004.jpg" alt="在售抽象水墨二" />
+            <img src="images/pho004.jpg" alt="在售抽象水墨二" loading="lazy" />
           </div>
           <div class="art-meta">
             <div class="shop-top">
@@ -544,7 +545,7 @@
         <div class="art-card shop-card">
           <div class="art-frame">
             <span class="status-badge available">在售原作</span>
-            <img src="images/pho005.jpg" alt="在售禅意水墨二" />
+            <img src="images/pho005.jpg" alt="在售禅意水墨二" loading="lazy" />
           </div>
           <div class="art-meta">
             <div class="shop-top">
@@ -559,7 +560,7 @@
         <div class="art-card shop-card">
           <div class="art-frame">
             <span class="status-badge sold">已藏 · SOLD</span>
-            <img src="images/pho006.jpg" alt="已藏作品二" />
+            <img src="images/pho006.jpg" alt="已藏作品二" loading="lazy" />
           </div>
           <div class="art-meta">
             <div class="shop-top">
@@ -570,7 +571,103 @@
             <button class="btn-inquire disabled" disabled>作品已售出</button>
           </div>
         </div>
+
+        <!-- 第 3 行 -->
+        <div class="art-card shop-card">
+          <div class="art-frame">
+            <span class="status-badge available">在售原作</span>
+            <img src="images/pho007.jpg" alt="在售抽象水墨三" loading="lazy" />
+          </div>
+          <div class="art-meta">
+            <div class="shop-top">
+              <h3>《空山·烟雨行舟》</h3>
+              <span class="price">藏家询价</span>
+            </div>
+            <p>尺寸：68 × 68 cm | 材质：生宣水墨镜心（含装裱）</p>
+            <button class="btn-inquire" onclick="inquireArt('《空山·烟雨行舟》')">咨询收藏此作</button>
+          </div>
+        </div>
+
+        <div class="art-card shop-card">
+          <div class="art-frame">
+            <span class="status-badge available">在售原作</span>
+            <img src="images/pho008.jpg" alt="在售禅意水墨三" loading="lazy" />
+          </div>
+          <div class="art-meta">
+            <div class="shop-top">
+              <h3>《无相·观自在》</h3>
+              <span class="price">藏家询价</span>
+            </div>
+            <p>尺寸：136 × 68 cm | 材质：纸本水墨（附收藏证书）</p>
+            <button class="btn-inquire" onclick="inquireArt('《无相·观自在》')">咨询收藏此作</button>
+          </div>
+        </div>
+
+        <div class="art-card shop-card">
+          <div class="art-frame">
+            <span class="status-badge available">在售原作</span>
+            <img src="images/pho009.jpg" alt="在售抽象水墨四" loading="lazy" />
+          </div>
+          <div class="art-meta">
+            <div class="shop-top">
+              <h3>《云水·禅心入墨》</h3>
+              <span class="price">藏家询价</span>
+            </div>
+            <p>尺寸：90 × 90 cm | 材质：纸本现代水墨（附收藏证书）</p>
+            <button class="btn-inquire" onclick="inquireArt('《云水·禅心入墨》')">咨询收藏此作</button>
+          </div>
+        </div>
+
+        <!-- 第 4 行 -->
+        <div class="art-card shop-card">
+          <div class="art-frame">
+            <span class="status-badge available">在售原作</span>
+            <img src="images/pho010.jpg" alt="在售抽象水墨五" loading="lazy" />
+          </div>
+          <div class="art-meta">
+            <div class="shop-top">
+              <h3>《鸿蒙·气韵生发》</h3>
+              <span class="price">藏家询价</span>
+            </div>
+            <p>尺寸：68 × 68 cm | 材质：生宣水墨镜心（含装裱）</p>
+            <button class="btn-inquire" onclick="inquireArt('《鸿蒙·气韵生发》')">咨询收藏此作</button>
+          </div>
+        </div>
+
+        <div class="art-card shop-card">
+          <div class="art-frame">
+            <span class="status-badge available">在售原作</span>
+            <img src="images/pho011.jpg" alt="在售禅意水墨四" loading="lazy" />
+          </div>
+          <div class="art-meta">
+            <div class="shop-top">
+              <h3>《静界·秋水长天》</h3>
+              <span class="price">藏家询价</span>
+            </div>
+            <p>尺寸：136 × 68 cm | 材质：纸本水墨（附收藏证书）</p>
+            <button class="btn-inquire" onclick="inquireArt('《静界·秋水长天》')">咨询收藏此作</button>
+          </div>
+        </div>
+
+        <div class="art-card shop-card">
+          <div class="art-frame">
+            <span class="status-badge sold">已藏 · SOLD</span>
+            <img src="images/pho012.jpg" alt="已藏作品三" loading="lazy" />
+          </div>
+          <div class="art-meta">
+            <div class="shop-top">
+              <h3>《归真·万象归元》</h3>
+              <span class="price sold-text">私人藏家珍藏</span>
+            </div>
+            <p>尺寸：90 × 180 cm | 材质：纸本抽象水墨</p>
+            <button class="btn-inquire disabled" disabled>作品已售出</button>
+          </div>
+        </div>
       </div>
+
+
+
+      
 
     
     
