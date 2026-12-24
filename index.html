@@ -726,8 +726,16 @@
       <option value="预约南京画室现场雅鉴">预约南京画室现场雅鉴</option>
       <option value="艺术展览 / 私人定制咨询">艺术展览 / 私人定制咨询</option>
     </select>
+
+
+   <!-- 新增：与原表单样式完全统一的留言栏 -->
+    <textarea id="visitorNote" rows="3" placeholder="补充留言（选填：如咨询润格、预约画室时间、海外邮寄等）" style="width: 100%; padding: 12px 14px; margin-bottom: 16px; border: 1px solid var(--border); background: #fff; font-family: inherit; font-size: 14px; color: var(--text-main); outline: none; resize: vertical;"></textarea>
+    
     <button type="submit" class="btn" style="width: 100%;">生成专属预约号</button>
   </form>
+
+
+
 
   <!-- 生成后的可视化预约凭证卡片（默认隐藏） -->
   <div id="artTicketBox" style="display: none; margin-top: 20px; padding: 22px; background: var(--bg-main); border: 1px solid var(--accent); border-radius: 4px;">
