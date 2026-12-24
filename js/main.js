@@ -84,8 +84,10 @@ function generateArtTicket(e) {
   const name = document.getElementById('visitorName').value.trim();
   const phone = document.getElementById('visitorPhone').value.trim();
   const art = document.getElementById('artSelect').value;
+  // 新增：读取留言内容，没填则显示“无”
+  const note = document.getElementById('visitorNote').value.trim() || '无';
 
-  // 生成随机4位预约编号
+  // 生成随机4位预约编号（完全保留你原有的编号规则）
   const randomCode = Math.floor(1000 + Math.random() * 9000);
   const ticketId = `LZH-${randomCode}`;
 
@@ -94,17 +96,19 @@ function generateArtTicket(e) {
     <div><strong>预约人：</strong>${name}</div>
     <div><strong>联系电话：</strong>${phone}</div>
     <div><strong>意向作品：</strong>${art}</div>
+    <div><strong>补充留言：</strong>${note}</div>
   `;
 
-  latestTicketText = `【李正衡艺术空间 · 收藏预约】\n预约编号：${ticketId}\n姓名：${name}\n电话：${phone}\n意向作品：${art}`;
+  // 同步更新一键复制发给微信的文本内容
+  latestTicketText = `【李正衡艺术空间 · 收藏预约】\n预约编号：${ticketId}\n姓名：${name}\n电话：${phone}\n意向作品：${art}\n补充留言：${note}`;
   document.getElementById('artTicketBox').style.display = 'block';
 }
 
-// 兼容所有环境的复制功能
+// 兼容所有环境的复制功能（完全保留你原有的优秀代码，无需改动）
 function copyTicketText() {
   if (navigator.clipboard && window.isSecureContext) {
     navigator.clipboard.writeText(latestTicketText).then(() => {
-      alert('预约信息已复制！请打开微信粘贴发送给工作室。');
+      alert('预约信息已复制！请打开微信粘贴发送给李老师。');
     });
   } else {
     const textarea = document.createElement('textarea');
@@ -113,7 +117,7 @@ function copyTicketText() {
     textarea.select();
     document.execCommand('copy');
     document.body.removeChild(textarea);
-    alert('预约信息已复制！请打开微信粘贴发送给工作室。');
+    alert('预约信息已复制！请打开微信粘贴发送给李老师。');
   }
 }
 
