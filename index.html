@@ -98,8 +98,16 @@
 
 
 <!-- 荣誉与证书图集（插入在现有成就文字列表下方） -->
+
 <div class="cert-section">
-  <h3 class="cert-subtitle">HONORS & CERTIFICATES · 荣誉证书与聘书</h3>
+
+  <!-- 直接复用原网页的标题结构与 class（请核对原网页中 ACHIEVEMENTS 对应的 class 名） -->
+  <div class="section-header"> <!-- 若原网页有外层容器请保留相同的 class -->
+    <p class="section-tag">HONORS & CERTIFICATES · 荣誉证书</p>
+    <h2 class="section-title">荣誉证书与聘书</h2>
+  </div>
+
+
   <div class="cert-grid">
     <!-- 证书 1（支持点击放大预览） -->
     <div class="cert-card" onclick="openLightbox('images/cert01.jpg')">
