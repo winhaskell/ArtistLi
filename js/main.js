@@ -122,3 +122,20 @@ function copyTicketText() {
 }
 
 
+function copyKuaishouId() {
+  const ksId = '3xgzpdhpyfyv7h6';
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(ksId).then(() => {
+      alert('快手号 3xgzpdhpyfyv7h6 已复制！请打开快手 App 搜索关注“李正衡”。');
+    });
+  } else {
+    const textarea = document.createElement('textarea');
+    textarea.value = ksId;
+    document.body.appendChild(textarea);
+    textarea.select();
+    document.execCommand('copy');
+    document.body.removeChild(textarea);
+    alert('快手号 3xgzpdhpyfyv7h6 已复制！请打开快手 App 搜索关注“李正衡”。');
+  }
+}
+
