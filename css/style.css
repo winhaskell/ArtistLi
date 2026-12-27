@@ -157,7 +157,82 @@ footer a { color: var(--accent); text-decoration: underline; font-weight: 500; }
 
 
 /* 荣誉证书区域 */
-/* 荣誉证书区域 */
+/* 荣誉证书区域：强制对齐与下方艺术作品一致的板块宽度 */
+.cert-section {
+  width: 100%;
+  max-width: 1200px; /* 如果你的网页主内容区更宽或更窄，可改成 1280px 或 1140px */
+  margin: 60px auto 0;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+/* 桌面端：每行 3 个 */
+.cert-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, 1fr) !important;
+  gap: 24px !important;
+  margin-top: 32px;
+}
+
+.cert-card {
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  cursor: pointer;
+  transition: transform 0.25s ease;
+}
+
+.cert-card:hover {
+  transform: translateY(-4px);
+}
+
+/* 固定 1:1 正方形容器（和下方画作一致） */
+.cert-img-box {
+  width: 100% !important;
+  aspect-ratio: 1 / 1 !important;
+  background-color: #f5f4f0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 完整显示证书，不裁切 */
+.cert-img-box img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.cert-card:hover .cert-img-box img {
+  transform: scale(1.03);
+}
+
+.cert-title {
+  margin-top: 14px;
+  font-size: 15px;
+  color: #222;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* 平板端：每行 2 个 */
+@media (max-width: 900px) {
+  .cert-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 16px !important;
+  }
+}
+
+/* 手机端：每行 1 个 */
+@media (max-width: 540px) {
+  .cert-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
 
 
 
