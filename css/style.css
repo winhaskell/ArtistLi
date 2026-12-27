@@ -149,3 +149,87 @@ footer a { color: var(--accent); text-decoration: underline; font-weight: 500; }
   .nav-links.active { display: flex; }
   .menu-toggle { display: block; }
 }
+
+
+
+
+
+
+
+/* 荣誉证书区域 */
+.cert-section {
+  margin-top: 48px;
+}
+
+.cert-subtitle {
+  font-size: 16px;
+  letter-spacing: 2px;
+  color: #666;
+  margin-bottom: 24px;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* 桌面端：固定每行 3 个 */
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.cert-card {
+  background: #faf9f6; /* 契合水墨网站的宣纸淡底色 */
+  border: 1px solid #e8e5df;
+  border-radius: 6px;
+  padding: 14px;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.cert-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* 核心：固定容器比例，与原图大小无关 */
+.cert-img-box {
+  width: 100%;
+  aspect-ratio: 4 / 3; /* 统一固定 4:3 比例 */
+  background-color: #f2f0eb;
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 完整显示证书内容，不裁切边角与公章 */
+.cert-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* 若希望填满无留白（会裁切边缘），可改为 cover */
+  display: block;
+}
+
+.cert-title {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #333;
+  text-align: center;
+  line-height: 1.5;
+}
+
+/* 平板端：每行 2 个 */
+@media (max-width: 900px) {
+  .cert-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+}
+
+/* 手机端：每行 1 个（或改为 repeat(2, 1fr) 每行 2 个） */
+@media (max-width: 540px) {
+  .cert-grid {
+    grid-template-columns: 1fr;
+  }
+}
