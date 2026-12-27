@@ -896,8 +896,11 @@
   <form id="inquiryForm" onsubmit="generateArtTicket(event)">
     <input type="text" id="visitorName" placeholder="您的姓名 *" required />
     <input type="tel" id="visitorPhone" placeholder="您的联系电话 *" required />
+    
     <select id="artSelect" required style="width: 100%; padding: 12px 14px; margin-bottom: 16px; border: 1px solid var(--border); background: #fff; font-family: inherit; font-size: 14px; color: var(--text-main); outline: none;">
+    
       <option value="">请选择感兴趣的作品或预约类型 *</option>
+      
       <option value="画作购买 / 作品收藏">画作购买 / 作品收藏</option>
       
       <option value="抽象雕塑 / 展馆设计">抽象雕塑 / 展馆设计</option>
@@ -962,6 +965,8 @@
     </div>
   </footer>
 
+
+  
   <!-- 高清大图灯箱弹窗 -->
   <div id="lightbox" class="lightbox" onclick="closeLightbox()">
     <span class="close-btn">&times;</span>
