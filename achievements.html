@@ -1,1 +1,356 @@
-achievement
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>李正衡艺术空间 </title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- 顶部导航栏 -->
+  <header>
+    <div class="container nav-wrapper">
+      <a href="#home" class="logo">李正衡<span>艺术空间</span></a>
+      <nav class="nav-links" id="navLinks">
+        
+        <a href="#about">个人简介</a>
+        
+        <a href="achievements.html">个人成就</a>
+        <a href="#gallery">艺术作品</a>
+
+        <a href="sculpture.html">现代抽象雕塑</a>
+        <a href="exhibition.html">现代展馆设计</a>
+        
+        <a href="shop.html">画作售卖</a>
+        <a href="#contact" class="nav-cta">联系方式</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+    </div>
+  </header>
+
+
+
+
+  
+  <!-- 2. 个人成就 -->
+  <section id="achievements" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">ACHIEVEMENTS · 个人成就</span>
+        <h2 class="section-title">荣誉奖项与艺术任职</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="year">2025</span>
+          <div class="detail">
+            <h3>《2025国际绘画网络大展》 · 国画作品银奖</h3>
+            <p>由澳大利亚画院主办，经中、美、日、澳多国资深评委团多轮评选，国画参展作品从全球佳作中脱颖而出荣获银奖。</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <span class="year">国际艺术交流</span>
+          <div class="detail">
+            <h3>法国国际艺术家与设计师协会（IDA）会员</h3>
+            <p>积极参与国际当代艺术展览与跨文化学术交流，推动中国现代抽象水墨走向海外艺术视野。</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <span class="year">学术任职</span>
+          <div class="detail">
+            <h3>中国书画艺术委员会终身会员</h3>
+            <p>深耕水墨艺术研究与创作数十年，多幅意象水墨及禅意题材作品被海内外艺术机构及私人藏家珍藏。</p>
+          </div>
+        </div>
+
+        
+      </div>
+    </div>
+
+
+
+
+<!-- 荣誉与证书图集（插入在现有成就文字列表下方） -->
+
+<div class="cert-section">
+
+
+
+  
+  <!-- 直接复用原网页的标题结构与 class（请核对原网页中 ACHIEVEMENTS 对应的 class 名） -->
+  <div class="section-header"> <!-- 若原网页有外层容器请保留相同的 class -->
+    <span class="section-subtitle">HONORS & CERTIFICATES & EXHIBITIONS· 荣誉证书</span>
+    <h2 class="section-title">证书聘书与国际展览</h2>
+  </div>
+
+
+  <div class="cert-grid">
+    <!-- 证书 1（支持点击放大预览） -->
+    <div class="cert-card" onclick="openLightbox('images/cert01.jpg')">
+      <div class="cert-img-box">
+        <img src="images/cert01.jpg" alt="抽象画银奖证书" loading="lazy">
+      </div>
+      <p class="cert-title">2025｜抽象画银奖证书</p>
+    </div>
+
+    <!-- 证书 2 -->
+    <div class="cert-card" onclick="openLightbox('images/cert05.jpg')">
+      <div class="cert-img-box">
+        <img src="images/cert05.jpg" alt="日中国际交流书画展金奖" loading="lazy">
+      </div>
+      <p class="cert-title">2022｜日中国际交流书画展金奖</p>
+    </div>
+
+    <!-- 证书 3 -->
+    <div class="cert-card" onclick="openLightbox('images/cert03.jpg')">
+      <div class="cert-img-box">
+        <img src="images/cert03.jpg" alt="澳大利亚国际绘画网络展" loading="lazy">
+      </div>
+      <p class="cert-title">2025｜澳大利亚国际绘画网络展获银奖</p>
+    </div>
+
+    <!-- 证书 4 -->
+    <div class="cert-card" onclick="openLightbox('images/cert04.jpg')">
+      <div class="cert-img-box">
+        <img src="images/cert04.jpg" alt="名家鉴赏与收藏" loading="lazy">
+      </div>
+      <p class="cert-title">名家鉴赏与收藏</p>
+    </div>
+
+    <!-- 证书 5 -->
+    <div class="cert-card" onclick="openLightbox('images/cert02.jpg')">
+      <div class="cert-img-box">
+        <img src="images/cert02.jpg" alt="抽象雕塑" loading="lazy">
+      </div>
+      <p class="cert-title">抽象雕塑</p>
+    </div>
+
+    <!-- 证书 6 -->
+    <div class="cert-card" onclick="openLightbox('images/cert06.jpg')">
+      <div class="cert-img-box">
+        <img src="images/cert06.jpg" alt="华美金星" loading="lazy">
+      </div>
+      <p class="cert-title">2025｜华美金星</p>
+    </div>
+
+
+    <!-- 证书 7 -->
+    <div class="cert-card" onclick="openLightbox('images/cert07.jpg')">
+      <div class="cert-img-box">
+        <img src="images/cert07.jpg" alt="国际设计师与艺术家协会" loading="lazy">
+      </div>
+      <p class="cert-title">2023｜法国国际设计师与艺术家协会（IDA）会员</p>
+    </div>
+
+    <!-- 证书 8 -->
+    <div class="cert-card" onclick="openLightbox('images/cert08.jpg')">
+      <div class="cert-img-box">
+        <img src="images/cert08.jpg" alt="香港高等美院" loading="lazy">
+      </div>
+      <p class="cert-title">香港高等美院特聘教授</p>
+    </div>
+
+    <!-- 证书 9 -->
+    <div class="cert-card" onclick="openLightbox('images/cert09.jpg')">
+      <div class="cert-img-box">
+        <img src="images/cert09.jpg" alt="100位中国当代艺术家" loading="lazy">
+      </div>
+      <p class="cert-title">2024｜全球展示：100位中国当代艺术家</p>
+    </div>
+ 
+
+
+     <!-- 证书 10 -->
+    <div class="cert-card" onclick="openLightbox('images/cert10.jpg')">
+      <div class="cert-img-box">
+        <img src="images/cert10.jpg" alt="法国IDA" loading="lazy">
+      </div>
+      <p class="cert-title">2022｜法国IDA“自然的抽象”国际当代艺术展入选证书</p>
+    </div>
+
+
+
+
+      <!-- 证书 11 -->
+    <div class="cert-card" onclick="openLightbox('images/cert11.jpg')">
+      <div class="cert-img-box">
+        <img src="images/cert11.jpg" alt="法国IDA" loading="lazy">
+      </div>
+      <p class="cert-title">2015｜法国国家美术学会 卢浮宫参展入选证明</p>
+    </div>
+
+
+        <!-- 证书 12 -->
+    <div class="cert-card" onclick="openLightbox('images/cert12.jpg')">
+      <div class="cert-img-box">
+        <img src="images/cert12.jpg" alt="法国巴黎 Le Ballon Rouge" loading="lazy">
+      </div>
+      <p class="cert-title">2015｜法国巴黎 Le Ballon Rouge 画廊个人画展</p>
+    </div>
+
+    
+  </div> <!-- 3. 对应上面的 .cert-grid 结束 -->
+  
+  </div> <!-- 2. 对应上面的 .container 结束 -->
+
+  </section>  <!-- 1. 对应最外层板块结束 -->
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  <!-- 5. 联系方式 -->
+  <section id="contact" class="section bg-alt">
+    <div class="container contact-box">
+      <div class="contact-info">
+        <span class="section-subtitle">CONTACT · 联系方式</span>
+        <h2 class="section-title">作品收藏与艺术交流</h2>
+        <p>如需收藏李正衡老师在售水墨原作、预约南京画室雅鉴或探讨展览合作，欢迎通过以下方式联系。</p>
+        <div class="contact-details">
+          <div><strong>地址：</strong>中国 · 江苏南京</div>
+          <div><strong>微信：</strong><span id="wechatNum">li1118798</span> <button class="copy-btn" onclick="copyWechat()">复制微信号</button></div>
+
+          <!-- 联系电话
+          <div><strong>联系电话：</strong><span id="wechatNum">100-8888-0002</span>  </div>
+          -->
+          
+          <div><strong>邮箱：</strong>15150669499@163.com</div>
+          
+        </div>
+
+
+
+          <!-- 新增：官方社交平台链接 -->
+          <div style="margin-top: 14px; display: flex; align-items: center; flex-wrap: wrap; gap: 10px;">
+            <strong>官方自媒体：</strong>
+            <a href="https://h1.nu/1DP-M" target="_blank" class="copy-btn" style="text-decoration: none;">小红书</a>
+
+
+            <!-- 新增快手链接 
+            <a href="https://live.kuaishou.com/profile/3xgzpdhpyfyv7h6" target="_blank" class="copy-btn" style="text-decoration: none;">快手</a>
+            -->
+            <button type="button" class="copy-btn" onclick="copyKuaishouId()" style="cursor: pointer;">快手（点击复制快手号）</button>
+
+
+            
+
+            <!-- 新增Instagram主页链接 
+            <a href="此处替换为Instagram主页链接" target="_blank" class="copy-btn" style="text-decoration: none;">Instagram</a>
+            -->
+            
+          </div>
+
+          <!-- 可选：如果想直接放微信二维码图片（不需要可删掉这一段） -->
+          <div style="margin-top: 16px;">
+            <img src="images/wechat-qr.jpg" alt="微信二维码" style="width: 110px; height: 110px; border: 1px solid #ddd; padding: 4px; background: #fff;" />
+            <p style="font-size: 12px; color: #666; margin-top: 4px;">扫码添加微信</p>
+          </div>
+
+
+      </div>
+
+
+
+
+      
+      
+    <div class="contact-form-wrap">
+  <form id="inquiryForm" onsubmit="generateArtTicket(event)">
+    <input type="text" id="visitorName" placeholder="您的姓名 *" required />
+    <input type="tel" id="visitorPhone" placeholder="您的联系电话 *" required />
+    
+    <select id="artSelect" required style="width: 100%; padding: 12px 14px; margin-bottom: 16px; border: 1px solid var(--border); background: #fff; font-family: inherit; font-size: 14px; color: var(--text-main); outline: none;">
+    
+      <option value="">请选择感兴趣的作品或预约类型 *</option>
+      
+      <option value="画作购买 / 作品收藏">画作购买 / 作品收藏</option>
+      
+      <option value="抽象雕塑 / 展馆设计">抽象雕塑 / 展馆设计</option>
+     
+      <option value="艺术展览 / 私人定制咨询">艺术展览 / 私人定制咨询</option>
+    </select>
+
+    
+   <!-- 新增：与原表单样式完全统一的留言栏 -->
+    <textarea id="visitorNote" rows="3" placeholder="补充留言（选填：如咨询价格、邮寄方式、预约时间等）" style="width: 100%; padding: 12px 14px; margin-bottom: 16px; border: 1px solid var(--border); background: #fff; font-family: inherit; font-size: 14px; color: var(--text-main); outline: none; resize: vertical;"></textarea>
+
+
+
+    
+<button type="submit" class="btn" style="width: 100%; background-color: #595959; color: #ffffff; border: 1px solid #595959; transition: 0.3s;" onmouseover="this.style.backgroundColor='#404040'" onmouseout="this.style.backgroundColor='#595959'">
+  生成专属预约号
+</button>
+
+    
+ 
+
+
+
+
+  <!-- 生成后的可视化预约凭证卡片（默认隐藏） -->
+  <div id="artTicketBox" style="display: none; margin-top: 20px; padding: 22px; background: var(--bg-main); border: 1px solid var(--accent); border-radius: 4px;">
+    <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px dashed var(--border); padding-bottom: 10px; margin-bottom: 12px;">
+      <span style="font-weight: 600; color: var(--accent);">✓ 专属雅鉴预约凭证已生成</span>
+      <span id="ticketNo" style="font-family: sans-serif; font-size: 13px; font-weight: 600; color: var(--text-main);"></span>
+    </div>
+    <div id="ticketContent" style="font-size: 14px; color: var(--text-main); line-height: 1.8; margin-bottom: 16px;"></div>
+    <div style="display: flex; gap: 10px;">
+      <button type="button" onclick="copyTicketText()" class="btn" style="flex: 1; padding: 10px; font-size: 13px;">复制预约信息（发微信）</button>
+      <a href="tel:13390769499" class="btn btn-outline" style="flex: 1; padding: 10px; font-size: 13px; text-align: center;">一键拨打电话</a>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+      
+    </div>
+  </section>
+
+
+
+
+
+
+  <!-- 底部版权与设计署名（上下左右正居中） -->
+  <footer>
+    <div class="container">
+      <div>© 2026 李正衡 版权所有</div>
+      <div style="margin-top: 4px;">
+        开发与设计: <a href="https://chenmujun.cn" target="_blank" rel="noopener noreferrer">Alan Chen</a>
+      </div>
+    </div>
+  </footer>
+
+
+  
+  <!-- 高清大图灯箱弹窗 -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <span class="close-btn">&times;</span>
+    <img id="lightboxImg" src="" alt="作品大图" />
+    <div id="lightboxCaption"></div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
